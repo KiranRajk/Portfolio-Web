@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .blink {
+      animation: blink 1s steps(2, start) infinite;
+    }
+    @keyframes blink {
+      to { visibility: hidden; }
+    }
+  </style>
+
+  <g stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- < -->
+    <polyline points="24,16 12,32 24,48" />
+
+    <!-- > -->
+    <polyline points="40,16 52,32 40,48" />
+
+    <!-- blinking slash -->
+    <line class="blink" x1="30" y1="12" x2="34" y2="52" />
+  </g>
+</svg>
