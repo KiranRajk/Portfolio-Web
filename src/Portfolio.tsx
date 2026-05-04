@@ -399,7 +399,7 @@ export default function Portfolio() {
                       <div className="p-3 bg-purple-100 dark:bg-purple-900/30 rounded-lg"><Mail className="text-purple-600 dark:text-purple-400 w-6 h-6" /></div>
                       <div>
                         <p className="text-sm text-slate-500">Email</p>
-                        <a href="mailto:kiranrajk2003@gmail.com" className="font-semibold text-slate-900 dark:text-white hover:text-blue-600">kiranrajk2003@gmail.com</a>
+                        <a href="mailto:kiranrajk.mycareer@gmail.com" className="font-semibold text-slate-900 dark:text-white hover:text-blue-600">kiranrajk.mycareer@gmail.com</a>
                       </div>
                     </div>
                     <div className="flex items-center gap-4 text-slate-700 dark:text-slate-300">
